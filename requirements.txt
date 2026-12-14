@@ -1,0 +1,6 @@
+# Everything here is free and runs on your own machine.
+# Versions are pinned to the ones this project was tested with, so a fresh
+# install behaves the same. These versions need Python 3.12 or newer.
+sentence-transformers==6.3.0   # the embedding model library (downloads a small free model on first run)
+numpy==2.5.5                   # fast maths on the embedding vectors
+pypdf==7.4.0                   # reads text out of PDF files

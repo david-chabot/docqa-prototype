@@ -1,0 +1,46 @@
+[
+  {"type": "paraphrase", "question": "How much holiday allowance do I get each year?", "file": "employee_handbook.md", "section": "Annual leave entitlement", "answer_contains": ["25"]},
+  {"type": "exact", "question": "What is form HR-207 for?", "file": "employee_handbook.md", "section": "Carrying over unused leave", "answer_contains": ["carry"]},
+  {"type": "plain", "question": "Which form do I use to book time off?", "file": "employee_handbook.md", "section": "Annual leave entitlement", "answer_contains": ["HR-204"]},
+  {"type": "paraphrase", "question": "Can I roll over vacation days I didn't use?", "file": "employee_handbook.md", "section": "Carrying over unused leave", "answer_contains": ["5"]},
+  {"type": "paraphrase", "question": "What time do I need to call in by if I'm ill?", "file": "employee_handbook.md", "section": "Sickness absence", "answer_contains": ["9:30"]},
+  {"type": "paraphrase", "question": "How long is paternity leave?", "file": "employee_handbook.md", "section": "Parental leave", "answer_contains": ["6 weeks"]},
+  {"type": "plain", "question": "How much notice do I have to give if I resign after probation?", "file": "employee_handbook.md", "section": "Probation and notice periods", "answer_contains": ["one month"]},
+  {"type": "paraphrase", "question": "When are appraisals held?", "file": "employee_handbook.md", "section": "Performance reviews", "answer_contains": ["April", "October"]},
+  {"type": "paraphrase", "question": "How do I make a formal complaint about how I've been treated?", "file": "employee_handbook.md", "section": "Raising a grievance", "answer_contains": ["HR-310"]},
+  {"type": "plain", "question": "What are the core hours?", "file": "employee_handbook.md", "section": "Working hours", "answer_contains": ["10:00", "16:00"]},
+
+  {"type": "plain", "question": "How long do I have to submit an expense claim?", "file": "expenses_policy.md", "section": "Submitting a claim", "answer_contains": ["30 days"]},
+  {"type": "paraphrase", "question": "What's the daily food budget when travelling overseas?", "file": "expenses_policy.md", "section": "Meals", "answer_contains": ["45"]},
+  {"type": "paraphrase", "question": "Can I fly business class?", "file": "expenses_policy.md", "section": "Rail and air travel", "answer_contains": ["economy"]},
+  {"type": "plain", "question": "How much can I claim per mile for driving my own car?", "file": "expenses_policy.md", "section": "Mileage", "answer_contains": ["45p"]},
+  {"type": "plain", "question": "What is the hotel limit in London?", "file": "expenses_policy.md", "section": "Hotels", "answer_contains": ["140"]},
+  {"type": "exact", "question": "What is expense code EX-ENT used for?", "file": "expenses_policy.md", "section": "Client entertainment", "answer_contains": ["client"]},
+
+  {"type": "plain", "question": "What is the minimum password length?", "file": "it_security_policy.md", "section": "Passwords", "answer_contains": ["14"]},
+  {"type": "paraphrase", "question": "Can I get my login codes by text message?", "file": "it_security_policy.md", "section": "Multi-factor authentication", "answer_contains": ["not permitted"]},
+  {"type": "plain", "question": "My laptop was stolen, what should I do?", "file": "it_security_policy.md", "section": "Lost or stolen devices", "answer_contains": ["4400"]},
+  {"type": "exact", "question": "What is ticket category SW-REQ?", "file": "it_security_policy.md", "section": "Software installation", "answer_contains": ["software"]},
+  {"type": "plain", "question": "Can I email Restricted information to a customer?", "file": "it_security_policy.md", "section": "Data classification", "answer_contains": ["never"]},
+  {"type": "paraphrase", "question": "How often do we get new computers?", "file": "it_security_policy.md", "section": "Laptop replacement", "answer_contains": ["four years"]},
+
+  {"type": "plain", "question": "How many days a week must I be in the office?", "file": "remote_work_policy.md", "section": "Office attendance", "answer_contains": ["two"]},
+  {"type": "paraphrase", "question": "Is there money for a desk at home?", "file": "remote_work_policy.md", "section": "Home office equipment", "answer_contains": ["250"]},
+  {"type": "exact", "question": "What is form HR-415?", "file": "remote_work_policy.md", "section": "Working from abroad", "answer_contains": ["approval"]},
+  {"type": "paraphrase", "question": "Will the company pay for my wifi at home?", "file": "remote_work_policy.md", "section": "Internet and utility costs", "answer_contains": ["not reimburse"]},
+
+  {"type": "paraphrase", "question": "What day is payday?", "file": "new_starter_guide.txt", "section": "Getting paid", "answer_contains": ["25th"]},
+  {"type": "paraphrase", "question": "What do I need to bring on day one?", "file": "new_starter_guide.txt", "section": "Before your first day", "answer_contains": ["passport"]},
+  {"type": "plain", "question": "How much does a replacement access badge cost?", "file": "new_starter_guide.txt", "section": "Building access", "answer_contains": ["15"]},
+
+  {"type": "paraphrase", "question": "How much does the employer put into my retirement fund?", "file": "benefits_summary.pdf", "section": "Pension", "answer_contains": ["6%"]},
+  {"type": "paraphrase", "question": "Is my family covered by the medical insurance?", "file": "benefits_summary.pdf", "section": "Private health insurance", "answer_contains": ["own cost"]},
+  {"type": "exact", "question": "What is expense code EX-WELL?", "file": "benefits_summary.pdf", "section": "Gym subsidy", "answer_contains": ["gym"]},
+  {"type": "paraphrase", "question": "How much can I spend on training courses each year?", "file": "benefits_summary.pdf", "section": "Learning budget", "answer_contains": ["1,000"]},
+  {"type": "plain", "question": "Is counselling available?", "file": "benefits_summary.pdf", "section": "Employee assistance programme", "answer_contains": ["six"]},
+
+  {"type": "unanswerable", "question": "What is the dress code in the office?"},
+  {"type": "unanswerable", "question": "Does Harbourline offer share options?"},
+  {"type": "unanswerable", "question": "Who is the chief executive?"},
+  {"type": "unanswerable", "question": "Can I bring my dog to the office?"}
+]

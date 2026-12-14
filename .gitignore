@@ -1,0 +1,9 @@
+# The Python environment: large, machine-specific, rebuilt from requirements.txt
+.venv/
+
+# Saved chunk embeddings: recomputed automatically on first run
+.cache/
+
+__pycache__/
+*.pyc
+.DS_Store
